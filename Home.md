@@ -20,5 +20,5 @@ Kinematic Motion Control (Player: moving by mouse click & Object: Fire)
 Dynamic Rigidbody Control (Fire Extinguisher)
 
 
-****add work distribution and milestone
+**add work distribution and milestone**
 ### 6/2 : Prototype Framework
