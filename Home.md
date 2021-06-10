@@ -21,4 +21,5 @@ Dynamic Rigidbody Control (Fire Extinguisher)
 
 
 **add work distribution and milestone**
-### 6/2 : Prototype Framework
+### 6/2 : Prototype Framework; Player Setup;
+### 6/10 : Fire Effects & Follower Buildup;
