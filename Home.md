@@ -24,3 +24,4 @@ Dynamic Rigidbody Control (Fire Extinguisher)
 ### 6/2 : Prototype Framework; Player Setup;
 ### 6/10 : Fire Effects & Follower Buildup;
 ### 6/11 : Water Buff & Gate Detection;
+### 6/12 : Skybox & Music;
