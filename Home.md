@@ -25,3 +25,4 @@ Dynamic Rigidbody Control (Fire Extinguisher)
 ### 6/10 : Fire Effects & Follower Buildup;
 ### 6/11 : Water Buff & Gate Detection;
 ### 6/12 : Skybox & Music;
+### 6/13 : WebGL Buildup;
