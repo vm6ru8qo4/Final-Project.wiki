@@ -1,4 +1,5 @@
-# Project Proposal
+# Final project
+introduction video : https://drive.google.com/file/d/1SbkmvcyaiL1u960tA8HAd1YMFKix4-2i/view?usp=sharing
 
 ## Topic
 3D- Maze Escape Game;
@@ -84,8 +85,6 @@ Ghost
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.32.png)
 Player Control
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.38.png)
-Pill
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.41.png)
 Water
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.45.png)
 Player
