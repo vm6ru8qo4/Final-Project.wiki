@@ -11,13 +11,13 @@ Ghost fire will expand, people will auto-follow player;
 
 ## Implementation Plan
 ### Cp1:
-3D Visualization (BIM model / Unity Asset Store can be used) - the maze
+3D Visualization (Unity Asset Store used) - the maze
 
 ### Cp2:
-Kinematic Motion Control (Player: moving by mouse click & Object: Fire)
+Kinematic Motion Control (Player moving by mouse click ,Followers & Fire tracing it)
 
 ### Cp3:
-Dynamic Rigidbody Control (Fire Extinguisher)
+Dynamic Character Control (Fire Extinguisher, bullet rigidbody shoot)
 
 ## Milestone
 6/2 : Prototype Framework; Player Setup;
@@ -28,7 +28,7 @@ Dynamic Rigidbody Control (Fire Extinguisher)
 
 6/12 : Skybox & Music;
 
-6/13 : WebGL Buildup;
+6/13 : GUI & WebGL Buildup;
 
 ***
 
@@ -37,13 +37,12 @@ Dynamic Rigidbody Control (Fire Extinguisher)
 
 ## Environment Setup
 ### Hierarchy
-Static: Office Maze, Gate, Effect;
+Static: Office Maze, Gate, Trigger ball, GUI dashboard;
 
-Kinematic: Player, Follower1, Follower2, Water;
+Kinematic: Player, Follower1, Follower2, Water, GhostFire1, GhostFire2;
 
-Dynamic: Fire Extinguisher;
+Dynamic: Fire Extinguisher, Bullet;
 
-Event System;
 
 ### Scenes
 using package downloaded from Enscape Asset Store
@@ -56,21 +55,21 @@ win the game by finding this shining gate!
 
 ### Effect
 Fire
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.08.19.png)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Fire.png)
 Water
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.08.33.png)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Water.png)
 Background Music
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.08.59.png)
 
 ### Game
 Player
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.08.png)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Player.png)
 Player Camera
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.17.png)
 2 Followers
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.24.png)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Followers.png)
 2 Ghost Fire
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.41.png)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/GhostFire.png)
 Water
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.48.png)
 water particle system
@@ -99,4 +98,4 @@ Tracing camera
 ## Work Division
 En-Hui: Game set up and code building
 Chia-Pei: Office Maze & report
-Shih: Demo game
+Shih: Demo game & Implementation plan
