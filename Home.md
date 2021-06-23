@@ -70,8 +70,6 @@ Player Camera
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Followers.png)
 2 Ghost Fire
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/GhostFire.png)
-Water
-![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.09.48.png)
 water particle system
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.10.01.png)
 
@@ -96,6 +94,6 @@ Tracing camera
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.44.00.png)
 
 ## Work Division
-En-Hui: Game set up and code building
-Chia-Pei: Office Maze & report
-Shih: Demo game & Implementation plan
+ En-Hui: Game set up and code building
+ Chia-Pei: Office Maze & report
+ Shih: Demo game & Implementation plan
