@@ -31,6 +31,8 @@ Dynamic Character Control (Fire Extinguisher, bullet rigidbody shoot)
 
 6/13 : GUI & WebGL Buildup;
 
+6/19: Updates
+
 ***
 
 
@@ -98,4 +100,43 @@ Tracing camera
  Shih: Demo game & Implementation plan;
 
 ## After demo updates
-###
+
+### Scene Update
+Start from the middle, add 1 more exit (total 2 exits)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.26.39.png)
+
+### Game Description Page (Keypress: Space)
+End Game (Keypress: Q)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8810.53.19.png)
+
+### Charactor Feature Page (Keypress: Space + Z)
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8810.56.25.png)
+
+### Free Camera Update
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.04.16.png)
+
+### Control Center
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.04.52.png)
+
+Switching camera from players
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.05.13.png)
+
+### Dashboard Control
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.05.21.png)
+
+Updates Code
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.05.32.png)
+
+### Bullet Bloom
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.06.09.png)
+
+### New Charactor: Extinguisher
+Find the orange ball to activate extinguisher
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.22.42.png)
+Code
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.22.23.png)
+Destroy the fire!
+![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-27%20%E4%B8%8A%E5%8D%8811.20.40.png)
+
+
+Thank you for your playing!
