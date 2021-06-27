@@ -88,6 +88,7 @@ Ghost
 Player Control
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.38.png)
 Water
+
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.45.png)
 Player
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%8812.43.48.png)
@@ -96,7 +97,9 @@ Tracing camera
 
 ## Work Division
  En-Hui: Game set up and code building;
+
  Chia-Pei: Office Maze & report;
+
  Shih: Demo game & Implementation plan;
 
 ## After demo updates
