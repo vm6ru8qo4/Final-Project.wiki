@@ -96,3 +96,6 @@ Tracing camera
  En-Hui: Game set up and code building;
  Chia-Pei: Office Maze & report;
  Shih: Demo game & Implementation plan;
+
+## After demo updates
+###
