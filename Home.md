@@ -60,6 +60,7 @@ win the game by finding this shining gate!
 Fire
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Fire.png)
 Water
+
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/Water.png)
 Background Music
 ![](https://github.com/vm6ru8qo4/Final-Project/blob/Peggy/Wiki%20pics/%E6%88%AA%E5%9C%96%202021-06-17%20%E4%B8%8A%E5%8D%881.08.59.png)
